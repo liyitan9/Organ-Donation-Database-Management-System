@@ -1,4 +1,4 @@
-# project_a4g9o_l8y1u_m8q4m
+# Organ Donation Database Management System
 
 Project Description
 - This project implement a database for the organ donation system.
